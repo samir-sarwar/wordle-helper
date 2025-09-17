@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Wordle Helper (Starter)",
+  "version": "1.0.0",
+  "description": "Suggests optimal next guesses for Wordle using a frequency-based scorer. Includes an import flow for larger word lists.",
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.nytimes.com/games/wordle/*"
+      ],
+      "js": [
+        "src/content.js"
+      ],
+      "css": [
+        "styles/panel.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
